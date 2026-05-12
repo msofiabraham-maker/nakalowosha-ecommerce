@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAKALOWOSHA PRINTING, DESIGNING AND FASHIONS</title>
+  <link rel="icon" href="images/logo/LOGO.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-frame">
+      <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" class="loader-logo" />
+      <div class="loader-ring"></div>
+      <p>Loading luxury commerce experience...</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-bar container">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" />
+        <span>NAKALOWOSHA</span>
+      </a>
+      <nav class="nav-menu" id="desktopNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="nav-cart">Cart <span class="cart-count" id="navCartCount">0</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search for products">
+          <span class="icon-search"></span>
+          <span class="search-text">Search for products</span>
+        </button>
+        <button class="icon-btn" id="mobileMenuToggle" aria-label="Open menu">
+          <span class="icon-menu"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="product.html">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart <span class="cart-count" id="mobileCartCount">0</span></a>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-panel-inner">
+        <input type="search" id="globalSearch" placeholder="Search products, brands, style, home essentials..." autocomplete="off" />
+        <div class="search-suggestions" id="searchSuggestions"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section hero-landing">
+      <div class="hero-glow hero-glow-left"></div>
+      <div class="hero-glow hero-glow-right"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Premium African Luxury Commerce</span>
+          <h1>NAKALOWOSHA PRINTING, DESIGNING AND FASHIONS</h1>
+          <p>Designing refined lifestyle collections in fashion, home accents, and premium branded experiences delivered with cinematic elegance.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="button button-primary">View Catalog</a>
+            <button class="button button-secondary" id="heroWhatsApp">Order on WhatsApp</button>
+          </div>
+        </div>
+        <div class="hero-showcase">
+          <div class="hero-card glass-panel glass-panel-large">
+            <div class="hero-card-badge">New Arrival</div>
+            <div class="hero-card-image"></div>
+            <div class="hero-card-body">
+              <h2>Artisanal Home Couture</h2>
+              <p>Luxury curtains, premium rugs and curated home essentials for modern African interiors.</p>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <span>120+</span>
+              <small>Hand-picked designs</small>
+            </div>
+            <div>
+              <span>24/7</span>
+              <small>Dedicated style concierge</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-split" id="catalog">
+      <div class="container section-tag">
+        <span>Collection</span>
+        <h2>Curated products for premium living</h2>
+        <p>Browse refined essentials designed with confidence, style, and flawless African luxury.</p>
+      </div>
+      <div class="container filter-panel">
+        <div class="filter-tags" id="categoryFilters">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="Kitchen Tools">Kitchen Tools</button>
+          <button class="filter-button" data-filter="Fashion and Clothing">Fashion and Clothing</button>
+          <button class="filter-button" data-filter="Household Tools">Household Tools</button>
+          <button class="filter-button" data-filter="Sports Clothing">Sports Clothing</button>
+          <button class="filter-button" data-filter="Others">Others</button>
+        </div>
+        <div class="filter-info">Smart product filtering driven by names, tags, descriptions and style data.</div>
+      </div>
+      <div class="container product-grid" id="productGrid"></div>
+      <div class="container load-more-block">
+        <p>Luxury catalog refreshed with smooth visuals and premium motion.</p>
+      </div>
+    </section>
+
+    <section class="section section-banner">
+      <div class="container banner-grid">
+        <div class="banner-card glass-panel">
+          <span>Exclusive Offer</span>
+          <h3>Ready-to-ship premium kitchen collections</h3>
+          <p>Discover powerful appliances, elegant dinnerware, and performance-driven home goods.</p>
+        </div>
+        <div class="banner-card glass-panel glow-right">
+          <span>Fashion Drop</span>
+          <h3>Luxury denim & tailored suiting</h3>
+          <p>Curated core essentials that elevate your wardrobe with confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-testimonials">
+      <div class="container section-tag">
+        <span>Trusted</span>
+        <h2>What our clients say</h2>
+      </div>
+      <div class="container testimonials-grid">
+        <article class="testimonial-card glass-panel">
+          <p>"NAKALOWOSHA transformed our brand presence with a stunning combination of design, craftsmanship, and next-level service."</p>
+          <strong>– Aisha M., Corporate Client</strong>
+        </article>
+        <article class="testimonial-card glass-panel">
+          <p>"The premium product quality and customer care made the ordering process feel effortless and truly luxurious."</p>
+          <strong>– Thabo N., Interior Stylist</strong>
+        </article>
+        <article class="testimonial-card glass-panel">
+          <p>"From tailored fashion to home décor, every piece delivered a cinematic experience framed in professional elegance."</p>
+          <strong>– Lindiwe K., Design Director</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand-logo footer-logo">
+          <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" />
+          <span>NAKALOWOSHA</span>
+        </a>
+        <p>Elite printing, designing and fashion commerce for discerning customers across Malawi and beyond.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="product.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+265 999 291 362</p>
+        <p>088 229 4817</p>
+        <p>mZIMBA SOUTH, CHAMPHIRA</p>
+      </div>
+    </div>
+    <div class="container footer-bar">
+      <span>© 2026 NAKALOWOSHA. Crafted for a premium African luxury commerce experience.</span>
+    </div>
+  </footer>
+
+  <button class="whatsapp-float" id="whatsappFloat" aria-label="Contact on WhatsApp">
+    <span class="icon-whatsapp"></span>
+    <strong>Order on WhatsApp</strong>
+  </button>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>

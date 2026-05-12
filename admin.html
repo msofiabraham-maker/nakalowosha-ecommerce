@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | NAKALOWOSHA</title>
+  <link rel="icon" href="images/logo/LOGO.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header admin-header">
+    <div class="header-bar container">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" />
+        <span>NAKALOWOSHA Admin</span>
+      </a>
+      <nav class="nav-menu" id="desktopNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="section section-split admin-panel">
+      <div class="container admin-dashboard glass-panel" id="adminDashboard">
+        <div class="admin-welcome">
+          <span>Admin console</span>
+          <h1>Upload premium products</h1>
+          <p>Use the form to save product details manually. New items appear instantly on the home catalog.</p>
+        </div>
+        <form class="admin-form" id="productForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="productImage">Upload Product Image</label>
+              <input type="file" id="productImage" accept="image/png, image/jpeg, image/webp" required />
+              <small>Max 5MB. PNG/JPG/JPEG/WEBP only.</small>
+            </div>
+            <div class="form-group preview-group">
+              <label>Image Preview</label>
+              <div class="image-preview" id="imagePreview">Preview will appear after selection.</div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="productName">Enter Product Name</label>
+              <input type="text" id="productName" placeholder="Product name" required />
+            </div>
+            <div class="form-group">
+              <label for="productPrice">Enter Product Price</label>
+              <input type="text" id="productPrice" placeholder="K0.00" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full-width">
+              <label for="productDescription">Enter Product Description</label>
+              <textarea id="productDescription" rows="4" placeholder="Detailed product description" required></textarea>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="productSizes">Enter Available Sizes</label>
+              <input type="text" id="productSizes" placeholder="e.g. Small, Medium, Large" required />
+            </div>
+            <div class="form-group">
+              <label for="productPromotion">Enter Promotion Percentage</label>
+              <input type="text" id="productPromotion" placeholder="e.g. 47%" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full-width">
+              <label for="productKeywords">Enter Optional Keywords/Tags</label>
+              <input type="text" id="productKeywords" placeholder="kitchen, fashion, home, décor" />
+            </div>
+          </div>
+          <button type="submit" class="button button-primary">Upload Product</button>
+          <p class="admin-feedback" id="adminFeedback"></p>
+        </form>
+        <div class="admin-list glass-panel" id="adminProductList">
+          <h2>Live product queue</h2>
+          <div class="admin-list-grid" id="adminListGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="loginModal" style="display:none;">
+    <div class="login-modal glass-panel">
+      <h2>Admin login</h2>
+      <p>Enter the secret password to access the dashboard.</p>
+      <input type="password" id="adminPassword" placeholder="Password" />
+      <button class="button button-primary" id="adminLoginBtn">Unlock admin</button>
+      <p class="admin-feedback" id="loginFeedback"></p>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

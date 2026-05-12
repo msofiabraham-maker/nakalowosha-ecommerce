@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | NAKALOWOSHA</title>
+  <link rel="icon" href="images/logo/LOGO.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-bar container">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" />
+        <span>NAKALOWOSHA</span>
+      </a>
+      <nav class="nav-menu" id="desktopNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Products</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="cart.html" class="nav-cart">Cart <span class="cart-count" id="navCartCount">0</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search for products">
+          <span class="icon-search"></span>
+          <span class="search-text">Search for products</span>
+        </button>
+        <button class="icon-btn" id="mobileMenuToggle" aria-label="Open menu">
+          <span class="icon-menu"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="product.html">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart <span class="cart-count" id="mobileCartCount">0</span></a>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-panel-inner">
+        <input type="search" id="globalSearch" placeholder="Search products, brands, style, home essentials..." autocomplete="off" />
+        <div class="search-suggestions" id="searchSuggestions"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero-secondary">
+      <div class="container hero-copy-wrapper">
+        <span class="eyebrow">Contact our team</span>
+        <h1>Start your premium order or design project.</h1>
+        <p>Connect with our experts for printed branding, custom fashion, curated home décor and fast luxury order support.</p>
+      </div>
+    </section>
+
+    <section class="section section-split contact-grid">
+      <div class="container contact-info glass-panel">
+        <span>Stay connected</span>
+        <h2>Reach out to NAKALOWOSHA</h2>
+        <p>For premium orders and fast service, use WhatsApp or call our support line. We make every interaction feel personal and polished.</p>
+        <div class="contact-cards">
+          <div class="contact-card glass-panel">
+            <h4>WhatsApp</h4>
+            <p>+265 999 291 362</p>
+            <a href="https://wa.me/265999291362" target="_blank" rel="noreferrer">Message now</a>
+          </div>
+          <div class="contact-card glass-panel">
+            <h4>Call</h4>
+            <p>088 229 4817</p>
+            <a href="tel:0882294817">Call now</a>
+          </div>
+          <div class="contact-card glass-panel">
+            <h4>Office</h4>
+            <p>mZIMBA SOUTH, CHAMPHIRA</p>
+            <span>Professional delivery & coordination</span>
+          </div>
+        </div>
+      </div>
+      <div class="container contact-form-panel glass-panel">
+        <span>Write to us</span>
+        <h2>Send your order request</h2>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" id="contactName" placeholder="Full name" required />
+            <input type="email" id="contactEmail" placeholder="Email address" required />
+          </div>
+          <div class="form-row">
+            <input type="tel" id="contactPhone" placeholder="Phone number" required />
+            <input type="text" id="contactSubject" placeholder="Subject" required />
+          </div>
+          <textarea id="contactMessage" rows="5" placeholder="Tell us about your project or order" required></textarea>
+          <button type="submit" class="button button-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section map-panel glass-panel">
+      <div class="container">
+        <h2>Find our luxury hub</h2>
+        <div class="map-placeholder">
+          <span>Google Maps placeholder</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand-logo footer-logo">
+          <img src="images/logo/LOGO.png" alt="NAKALOWOSHA logo" />
+          <span>NAKALOWOSHA</span>
+        </a>
+        <p>Elite printing, designing and fashion commerce for discerning customers across Malawi and beyond.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="product.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+265 999 291 362</p>
+        <p>088 229 4817</p>
+        <p>mZIMBA SOUTH, CHAMPHIRA</p>
+      </div>
+    </div>
+    <div class="container footer-bar">
+      <span>© 2026 NAKALOWOSHA. Crafted for a premium African luxury commerce experience.</span>
+    </div>
+  </footer>
+
+  <button class="whatsapp-float" id="whatsappFloat" aria-label="Contact on WhatsApp">
+    <span class="icon-whatsapp"></span>
+    <strong>Order on WhatsApp</strong>
+  </button>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>
